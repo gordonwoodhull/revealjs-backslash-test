@@ -1,11 +1,11 @@
 ---
 title: test brand extension
 format:
-  html: default
-  dashboard: default
+  # html: default
+  # dashboard: default
   revealjs: default
-  typst:
-    output-ext: typ
+  # typst:
+  #   output-ext: typ
 _quarto:
   tests:
     html:

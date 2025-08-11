@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: 04ff562c-9303-4ffd-8f35-9aec815ed37e
+      url: https://gordonwoodhull.quarto.pub/revealjs-backslash-test
